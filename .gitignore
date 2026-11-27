@@ -8,3 +8,12 @@ __pycache__/
 # OS specific files
 .DS_Store
 Thumbs.db
+
+# Environments / secrets
+.venv/
+env/
+.env
+
+# Jupyter / OS
+.ipynb_checkpoints/
+.DS_Store
